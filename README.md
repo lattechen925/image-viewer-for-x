@@ -1,6 +1,6 @@
 # X 图片查看器 · 官网
 
-这是 [X 图片查看器](https://lattechen925.github.io/x-image-reader/) 的宣传页与在线演示。站点由 GitHub Pages 从本仓库 `main` 分支根目录直接发布（`.nojekyll`）。
+这是 [X 图片查看器](https://lattechen925.github.io/image-viewer-for-x/) 的宣传页与在线演示。站点由 GitHub Pages 从本仓库 `main` 分支根目录直接发布（`.nojekyll`）。
 
 ## 页面
 
@@ -22,7 +22,7 @@ python3 -m http.server 4177 --bind 127.0.0.1
 
 Chrome 应用商店：<https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf>
 
-手动安装包（Chrome / Edge / Firefox）在 [Releases](https://github.com/lattechen925/x-image-reader/releases) 中；页面的「需要手动安装或使用 Firefox？」折叠区指向最新 release。Firefox 版不含 OCR 资源。
+手动安装包（Chrome / Edge / Firefox）在 [Releases](https://github.com/lattechen925/image-viewer-for-x/releases) 中；页面的「需要手动安装或使用 Firefox？」折叠区指向最新 release。Firefox 版不含 OCR 资源。
 
 ## 在线演示的生成
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lattechen925.github.io/x-image-reader/sitemap.xml
+Sitemap: https://lattechen925.github.io/image-viewer-for-x/sitemap.xml
