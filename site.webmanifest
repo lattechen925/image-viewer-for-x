@@ -1,10 +1,10 @@
 {
   "name": "X 图片查看器",
   "short_name": "X 图片查看器",
-  "description": "把 X 上的图看清楚。",
+  "description": "在 X 上，更清晰地看图。支持 Chrome 与 Edge。",
   "icons": [{ "src": "assets/icon.png", "sizes": "128x128", "type": "image/png" }],
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#eef2f6",
-  "theme_color": "#0f1115"
+  "background_color": "#071c34",
+  "theme_color": "#071c34"
 }

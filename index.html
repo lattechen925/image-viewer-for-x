@@ -4,39 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>X 图片查看器 — 把 X 上的图看清楚</title>
-  <meta name="description" content="X 图片查看器是一款适用于 x.com 和 twitter.com 的浏览器扩展。点开图片就能全屏缩放、切换多图、本地识别并复制图中文字，再把原图带走。免费，无需账户。">
+  <title>X 图片查看器 — 在 X 上，更清晰地看图</title>
+  <meta name="description" content="X 图片查看器是一款适用于 Chrome 与 Edge 的 X 图片阅读器：全屏缩放、选中图里的文字、多图与 GIF 切换、高清加载和原图下载。免费，适用于 x.com 与 twitter.com。">
   <link rel="canonical" href="https://lattechen925.github.io/image-viewer-for-x/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="X 图片查看器">
-  <meta property="og:title" content="X 图片查看器 — 把 X 上的图看清楚">
-  <meta property="og:description" content="点开一张图，进入只留下图片的阅读器：放大细节、选中图里的文字、翻完整个帖子，再把原图带走。">
+  <meta property="og:title" content="X 图片查看器 — 在 X 上，更清晰地看图">
+  <meta property="og:description" content="点开 X 的一张图，进入全屏阅读器。放大细节、选中图里的文字、翻页，再把原图带走。支持 Chrome / Edge。">
   <meta property="og:url" content="https://lattechen925.github.io/image-viewer-for-x/">
   <meta property="og:image" content="https://lattechen925.github.io/image-viewer-for-x/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="X 图片查看器宣传图：把 X 上的图，看清楚。">
+  <meta property="og:image:alt" content="X 图片查看器：在 X 上，更清晰地看图。支持 Chrome / Edge。">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="X 图片查看器 — 把 X 上的图看清楚">
-  <meta name="twitter:description" content="放大细节、选中图里的文字、翻完整个帖子，再把原图带走。">
+  <meta name="twitter:title" content="X 图片查看器 — 在 X 上，更清晰地看图">
+  <meta name="twitter:description" content="点开 X 的一张图，进入全屏阅读器。放大、选字、翻图，再把原图带走。">
   <meta name="twitter:image" content="https://lattechen925.github.io/image-viewer-for-x/assets/og-cover.png">
-  <meta name="theme-color" content="#f1f4f8">
+  <meta name="theme-color" content="#071c34">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="assets/fonts/noto-serif-sc-900.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="assets/fonts/noto-sans-sc-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-sans-sc-900.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "X 图片查看器",
     "alternateName": "Image Viewer for X",
-    "description": "适用于 x.com 和 twitter.com 的全屏图片阅读器：缩放、多图切换、本地文字识别、复制与下载。",
+    "description": "适用于 Chrome 与 Edge 的 X 图片全屏阅读器：缩放、图中文字识别、多图与 GIF 切换、高清加载和原图下载。",
     "applicationCategory": "BrowserApplication",
-    "operatingSystem": "Chrome, Edge, Firefox",
+    "operatingSystem": "Chrome, Edge",
     "url": "https://lattechen925.github.io/image-viewer-for-x/",
     "sameAs": "https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
@@ -45,283 +43,134 @@
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
+
   <header class="site-header">
-    <div class="header-inner">
+    <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="X 图片查看器，回到顶部">
         <img src="assets/icon.png" width="36" height="36" alt="">
-        <span class="brand-name">X 图片查看器</span>
+        <span>X 图片查看器</span>
       </a>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="#features">能做什么</a>
-        <a href="#try">在线试用</a>
-        <a href="#shortcuts">快捷键</a>
-      </nav>
-      <a class="header-cta" href="https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf" target="_blank" rel="noopener noreferrer">安装到 Chrome <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
+      <div class="header-tools">
+        <p class="compat"><span class="compat-mark" aria-hidden="true"></span>支持 <strong>Chrome</strong> / <strong>Edge</strong></p>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="#features">功能</a>
+          <a href="#install">安装</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>给 X 做的图片阅读器<span class="eyebrow-sep" aria-hidden="true">/</span><span class="eyebrow-latin">Image Viewer for X</span></p>
-        <h1 id="hero-title">X 上的图，<br>值得<span class="text-select"><span>看清楚</span></span>。</h1>
-        <p class="lede">点开任意一张图，进入一个只留下图片的阅读器。放大细节、选中图里的文字、翻完整个帖子，再把原图带走。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf" target="_blank" rel="noopener noreferrer"><span>免费安装到 Chrome</span><span class="button-arrow" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
-          <a class="text-link hero-try" href="#try">不装，先试用 <span aria-hidden="true">↓</span></a>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>X / TWITTER · IMAGE READER</p>
+          <h1 id="hero-title">在 X 上，<br><span class="accent">更清晰地看图</span>。</h1>
+          <p class="lede">点开一张图，进入全屏阅读器。放大细节、翻完整个帖子、选中图里的文字，再把原图带走。</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf" target="_blank" rel="noopener noreferrer">安装到 Chrome <span class="button-icon" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
+            <a class="button button-ghost" href="demo/index.html?manual-open=1" target="_blank" rel="noopener noreferrer">在线试用 <span class="button-icon" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
+          </div>
+          <ul class="hero-notes" aria-label="产品要点">
+            <li>适用于 x.com / twitter.com</li>
+            <li>免费</li>
+            <li>无需账户</li>
+            <li>本地文字识别</li>
+          </ul>
         </div>
-        <ul class="hero-facts" aria-label="产品要点">
-          <li>免费</li>
-          <li>无需账户</li>
-          <li>本地处理</li>
-          <li>20 种语言</li>
+
+        <figure class="hero-media">
+          <div class="hero-shot-wrap">
+            <span class="shot-label" aria-hidden="true">真实界面</span>
+            <div class="hero-shot">
+              <img src="assets/shots/coast-gallery-600.webp" srcset="assets/shots/coast-gallery-600.webp 600w, assets/shots/coast-gallery.webp 740w" sizes="(min-width: 1000px) 590px, (min-width: 760px) 52vw, 92vw" width="740" height="475" alt="X 图片查看器打开的阅读界面：一张海岸日落照片，左上角显示 2 / 3，底部是缩放和下载工具条。">
+            </div>
+          </div>
+          <figcaption>同一帖里的照片与 GIF，在同一个阅读器里接着看。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-mark" aria-hidden="true"></span>打开之后 / WHAT YOU GET</p>
+            <h2 id="features-title">看懂一张图，<br>不止是放大。</h2>
+          </div>
+          <p class="section-intro">从看清细节，到读图里的文字，再到换图、保存和下次接着看。常用的，都在手边。</p>
+        </header>
+
+        <ul class="feature-grid">
+          <li class="feature">
+            <p class="feature-kicker">ZOOM &amp; PAN</p>
+            <h3>想多近，就多近</h3>
+            <p>默认适应窗口，按比例完整显示；点一下切到 1:1。滚轮、双击和 + / − 都能缩放，放大后拖动，长图还能翻屏阅读。</p>
+          </li>
+          <li class="feature">
+            <p class="feature-kicker">LOCAL OCR</p>
+            <h3>图里的字，也能直接选</h3>
+            <p>Chrome / Edge 会在本机自动识别文字。文字贴在图上，直接拖选复制；也可以打开文字栏，一次复制全文。</p>
+          </li>
+          <li class="feature">
+            <p class="feature-kicker">PHOTOS &amp; GIFS</p>
+            <h3>同一帖，接着翻</h3>
+            <p>同一帖的照片和 GIF 按顺序排成一组，方向键就能换图；GIF 可以播放或暂停，普通视频仍由 X 自己播放。</p>
+          </li>
+          <li class="feature">
+            <p class="feature-kicker">READING MEMORY</p>
+            <h3>下次打开，还在原地</h3>
+            <p>切回一张图，会恢复缩放比例、查看模式和阅读位置；重新打开长图，放大时也会回到上次停下的地方。</p>
+          </li>
+          <li class="feature">
+            <p class="feature-kicker">HD &amp; ORIGINALS</p>
+            <h3>高清按需，原图优先</h3>
+            <p>按当前显示尺寸加载更清晰的版本。复制或下载优先取 X 原图，失败时回退到当前已加载的版本。</p>
+          </li>
+          <li class="feature">
+            <p class="feature-kicker">TOOLBAR &amp; LANGUAGES</p>
+            <h3>工具条，也顺手</h3>
+            <p>四向停靠，20 种界面语言，内置使用指南与快捷键；需要安静时，还能关掉后台文字识别。</p>
+          </li>
         </ul>
-      </div>
 
-      <div class="hero-visual">
-        <div class="hero-visual-meta" aria-hidden="true"><span>真实界面</span><span>1280 × 800</span></div>
-        <div class="shot-shell" data-loupe-zone>
-          <img class="hero-shot" src="assets/shots/guide-800.webp" srcset="assets/shots/guide-800.webp 800w, assets/shots/guide.webp 1280w" sizes="(min-width: 1100px) 750px, (min-width: 720px) 54vw, 92vw" width="1280" height="800" alt="X 图片查看器中打开《泉州漫步指南》长图，图片完整适应窗口，底部悬浮着缩放、复制、下载等按钮。" fetchpriority="high">
-          <div class="loupe" data-loupe aria-hidden="true">
-            <img class="loupe-img" src="assets/shots/guide.webp" alt="">
-            <span class="loupe-cross loupe-cross-x"></span>
-            <span class="loupe-cross loupe-cross-y"></span>
-            <span class="loupe-readout">2.3×</span>
-          </div>
-        </div>
-        <p class="hero-visual-note"><span class="pulse-mark" aria-hidden="true"></span><span>移动指针，把放大镜挪到图上<span class="note-touch">；触屏轻点也可以</span></span></p>
-        <span class="crop corner-tl" aria-hidden="true"></span>
-        <span class="crop corner-br" aria-hidden="true"></span>
-      </div>
-    </section>
-
-    <section class="manifesto" aria-labelledby="manifesto-title">
-      <div class="section-index" aria-hidden="true"><span>读图这件小事</span><span class="index-rule"></span><span>可在 x.com 与 twitter.com 使用</span></div>
-      <div class="manifesto-inner" data-reveal>
-        <h2 id="manifesto-title">“点开大图”，<br>还可以再大一点。</h2>
-        <div class="manifesto-copy">
-          <p>在 X 上，信息常常藏在图片的细节里：一张很长的旅行路线、一条信息量很大的截图、一帧想要反复看的动图。</p>
-          <p>X 图片查看器只做一件事——让这些图真正可读。打开时完整显示，想看细节就放大到原始像素，图里的字也可以直接选中。</p>
+        <div class="local-note">
+          <span class="local-tag">LOCAL</span>
+          <p>文字识别使用随扩展打包的 PaddleOCR.js 在本机完成，图片和文字不会上传。没有账号、广告、统计或开发者服务器。<a class="inline-link" href="privacy.html">读隐私政策 <span aria-hidden="true">→</span></a></p>
         </div>
       </div>
-    </section>
-
-    <section class="explorer" id="features" aria-labelledby="features-title">
-      <div class="explorer-head" data-reveal>
-        <div>
-          <p class="eyebrow eyebrow-dark"><span class="status-dot" aria-hidden="true"></span>打开阅读器之后</p>
-          <h2 id="features-title">从第一眼，<br>到最后一字。</h2>
-        </div>
-        <p class="explorer-intro">最常见的几个动作，都在这里。点一下左侧的分类，看它真实的样子。</p>
-      </div>
-
-      <div class="explorer-layout">
-        <div class="feature-tabs" role="tablist" aria-label="功能介绍" aria-orientation="vertical">
-          <button class="feature-tab" id="tab-zoom" type="button" role="tab" aria-selected="true" aria-controls="panel-zoom" tabindex="0">
-            <span class="tab-marker" aria-hidden="true"></span>
-            <span><span class="tab-title">放大细节</span><span class="tab-desc">从适应窗口到 1:1</span></span>
-          </button>
-          <button class="feature-tab" id="tab-text" type="button" role="tab" aria-selected="false" aria-controls="panel-text" tabindex="-1">
-            <span class="tab-marker" aria-hidden="true"></span>
-            <span><span class="tab-title">读图中的字</span><span class="tab-desc">选中、复制、提取全文</span></span>
-          </button>
-          <button class="feature-tab" id="tab-custom" type="button" role="tab" aria-selected="false" aria-controls="panel-custom" tabindex="-1">
-            <span class="tab-marker" aria-hidden="true"></span>
-            <span><span class="tab-title">调成顺手的</span><span class="tab-desc">工具条、语言、识别开关</span></span>
-          </button>
-        </div>
-
-        <div class="feature-panels">
-          <div class="feature-panel is-active" id="panel-zoom" role="tabpanel" aria-labelledby="tab-zoom" tabindex="0">
-            <div class="panel-copy">
-              <h3>先看全，<br>再看细。</h3>
-              <p>默认按原图宽高比完整显示，不裁切；点一下状态按钮，就切到 1:1 原始大小。滚轮、双击与 + / − 都能缩放。放大后以指针为中心，拖动或翻屏继续读；更清晰的版本会按显示尺寸按需加载。</p>
-              <ul class="hints" aria-label="相关操作">
-                <li><kbd>0</kbd><span>适应窗口</span></li>
-                <li><kbd>1</kbd><span>原始大小</span></li>
-                <li><kbd>⌘ + 滚轮</kbd><span>以指针为中心缩放</span></li>
-              </ul>
-            </div>
-            <figure class="panel-media">
-              <button class="shot-button" type="button" data-lightbox="assets/shots/guide.webp" data-lightbox-alt="X 图片查看器中打开的《泉州漫步指南》长图，底部工具条显示 48% 缩放。" data-lightbox-caption="适应窗口的《泉州漫步指南》，底部工具条显示当前缩放比例。">
-                <img src="assets/shots/guide-800.webp" srcset="assets/shots/guide-800.webp 800w, assets/shots/guide.webp 1280w" sizes="(min-width: 1000px) 610px, (min-width: 700px) 56vw, 92vw" width="1280" height="800" alt="X 图片查看器全屏显示《泉州漫步指南》，图片完整显示，底部是悬浮工具栏。" loading="lazy" decoding="async">
-                <span class="shot-expand" aria-hidden="true">放大截图 ↗</span>
-              </button>
-              <figcaption>1280 × 800 · 界面来自扩展本体</figcaption>
-            </figure>
-          </div>
-
-          <div class="feature-panel" id="panel-text" role="tabpanel" aria-labelledby="tab-text" tabindex="0" hidden>
-            <div class="panel-copy">
-              <h3>图里写的字，<br>也能直接选。</h3>
-              <p>Chrome / Edge 会在本机自动识别图中文字。文字层贴在图片上，移到字上就能拖选，再用 Ctrl / ⌘ + C 复制；也可以打开右侧文字栏，把全文一次复制。识别不联网，图片不上传。</p>
-              <ul class="hints" aria-label="相关操作">
-                <li><kbd>拖选文字</kbd><span>贴在图上</span></li>
-                <li><kbd>Ctrl / ⌘ + C</kbd><span>复制选中内容</span></li>
-                <li><kbd>本地 OCR</kbd><span>随扩展打包</span></li>
-              </ul>
-              <button class="text-link panel-inline-link" type="button" data-lightbox="assets/shots/text-drawer.webp" data-lightbox-alt="X 图片查看器的右侧文字栏，列出从图片中识别出的全部文字，底部有复制全文按钮。" data-lightbox-caption="文字栏占用右侧布局，不遮住图片；底部可以一键复制全文。">查看文字栏截图 <span aria-hidden="true">↗</span></button>
-            </div>
-            <figure class="panel-media">
-              <button class="shot-button" type="button" data-lightbox="assets/shots/text-select.webp" data-lightbox-alt="X 图片查看器识别出图片中的英文，并用蓝色高亮选中了“YES,”。" data-lightbox-caption="识别出的文字直接叠在图上，拖选就和普通网页文字一样。">
-                <img src="assets/shots/text-select-800.webp" srcset="assets/shots/text-select-800.webp 800w, assets/shots/text-select.webp 1280w" sizes="(min-width: 1000px) 610px, (min-width: 700px) 56vw, 92vw" width="1280" height="800" alt="X 图片查看器识别出图片中的英文，并用蓝色高亮选中了“YES,”。" loading="lazy" decoding="async">
-                <span class="shot-expand" aria-hidden="true">放大截图 ↗</span>
-              </button>
-              <figcaption>Chrome / Edge 支持 · 图中文字在本机识别</figcaption>
-            </figure>
-          </div>
-
-          <div class="feature-panel" id="panel-custom" role="tabpanel" aria-labelledby="tab-custom" tabindex="0" hidden>
-            <div class="panel-copy">
-              <h3>工具条，<br>跟着你走。</h3>
-              <p>把工具条停靠在顶部、底部、左侧或右侧；设成 20 种界面语言之一；需要专注时，还可以关掉后台文字识别。每个按钮都有提示，左下角的问号里随时能打开完整指南与快捷键。</p>
-              <ul class="hints" aria-label="相关操作">
-                <li><kbd>20 种语言</kbd><span>立即生效</span></li>
-                <li><kbd>四向停靠</kbd><span>会记住位置</span></li>
-                <li><kbd>可关的后台识别</kbd><span>需要时手动开始</span></li>
-              </ul>
-            </div>
-            <figure class="panel-media">
-              <button class="shot-button" type="button" data-lightbox="assets/shots/settings.webp" data-lightbox-alt="X 图片查看器的设置面板：四向工具条位置、语言下拉框和后台文字识别开关。" data-lightbox-caption="设置从齿轮打开：工具条位置、语言和后台文字识别都在这里。">
-                <img src="assets/shots/settings-800.webp" srcset="assets/shots/settings-800.webp 800w, assets/shots/settings.webp 1280w" sizes="(min-width: 1000px) 610px, (min-width: 700px) 56vw, 92vw" width="1280" height="800" alt="X 图片查看器的设置面板：四向工具条位置、语言下拉框和后台文字识别开关。" loading="lazy" decoding="async">
-                <span class="shot-expand" aria-hidden="true">放大截图 ↗</span>
-              </button>
-              <figcaption>设置面板 · 点击空白处或按 Esc 关闭</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-
-      <div class="more-features" role="group" aria-label="更多功能">
-        <article class="more-card">
-          <div class="more-art more-art-media" aria-hidden="true"><span>←</span><strong>1</strong><i>/</i><span>3</span><span>→</span></div>
-          <h3>照片和 GIF，顺着翻</h3>
-          <p>同一帖里的照片与 GIF 合成一组，方向键或两侧箭头切换。GIF 可以播放、暂停；普通视频仍由 X 自己播放。</p>
-        </article>
-        <article class="more-card">
-          <div class="more-art more-art-zoom" aria-hidden="true"><strong>48</strong><span>%</span><i>→</i><strong>100</strong><span>%</span></div>
-          <h3>回来，接着上次读</h3>
-          <p>切回一张图会恢复之前的缩放、阅读位置和拖动位置。重新打开长图，放大时也会回到停下的地方。</p>
-        </article>
-        <article class="more-card">
-          <div class="more-art more-art-copy" aria-hidden="true"><span class="art-chip">原图</span><span class="art-arrow">→</span><span class="art-chip art-chip-light">本地</span></div>
-          <h3>复制、下载，先拿原图</h3>
-          <p>复制或下载优先使用 X 原图；原图获取失败时，自动回退到当前已加载的清晰版本。</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="privacy-band" aria-labelledby="privacy-title">
-      <div class="privacy-lead" data-reveal>
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>本地处理 / Local by design</p>
-        <h2 id="privacy-title">图上写了什么，<br>只留在这台设备。</h2>
-      </div>
-      <div class="privacy-copy" data-reveal>
-        <p>文字识别使用随扩展一起打包的 PaddleOCR.js 和模型，在本机完成。没有开发者服务器，没有账户、广告、分析或跟踪；设置与阅读位置只保存在浏览器的本地存储里。</p>
-        <ul class="privacy-stamps" aria-label="隐私承诺">
-          <li>没有账户</li>
-          <li>没有广告</li>
-          <li>没有分析</li>
-          <li>没有远程代码</li>
-        </ul>
-        <p class="privacy-note">图中文字识别仅 Chrome / Edge 提供；Firefox 版本不包含 OCR 资源。</p>
-        <a class="text-link" href="privacy.html">阅读完整隐私政策 <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="try-section" id="try" aria-labelledby="try-title">
-      <div class="section-head" data-reveal>
-        <div>
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>在线试用 / 不用安装</p>
-          <h2 id="try-title">现在就点开<span class="nowrap">一张。</span></h2>
-        </div>
-        <p>下面运行的是扩展里同一套阅读器，放在演示时间线上。点一下图片，试试缩放、拖动和「适应窗口 / 原始大小」切换。在线演示不包含图中文字识别，那要在扩展里运行。</p>
-      </div>
-      <div class="demo-frame" data-reveal>
-        <div class="demo-frame-bar" aria-hidden="true"><span>demo / image-viewer-for-x</span><span><i></i><i></i><i></i></span></div>
-        <iframe src="demo/index.html?manual-open=1" title="X 图片查看器在线演示：点开自动打开的演示图片，可体验缩放、拖动和切换查看模式" loading="lazy"></iframe>
-      </div>
-      <p class="demo-foot"><span>演示不会上传任何内容。</span><a class="text-link" href="demo/index.html?manual-open=1" target="_blank" rel="noopener noreferrer">在新页面打开演示 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a></p>
-    </section>
-
-    <section class="shortcuts" id="shortcuts" aria-labelledby="shortcuts-title">
-      <div class="shortcuts-copy" data-reveal>
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>快捷键</p>
-        <h2 id="shortcuts-title">不用找按钮。<br>手留在键盘上。</h2>
-        <p>常用操作都有快捷键；左下角的问号随时打开完整指南。Esc 会从面板到阅读器逐层关闭。</p>
-        <p class="shortcut-extra">还有：双击切换适应 / 原始大小；Ctrl / ⌘ + 滚轮以指针为中心缩放；空格或 PageDown 翻一屏。</p>
-        <button class="help-shot-button" type="button" data-lightbox="assets/shots/help.webp" data-lightbox-alt="X 图片查看器的使用指南和快捷键面板，覆盖在阅读器左侧。" data-lightbox-caption="问号打开的帮助面板：使用指南和完整快捷键。">
-          <img src="assets/shots/help-800.webp" srcset="assets/shots/help-800.webp 800w, assets/shots/help.webp 1280w" sizes="(min-width: 980px) 380px, 80vw" width="1280" height="800" alt="X 图片查看器的使用指南和快捷键面板。" loading="lazy" decoding="async">
-          <span>查看帮助面板 ↗</span>
-        </button>
-      </div>
-      <dl class="shortcut-grid" data-reveal aria-label="键盘快捷键">
-        <div><dt><kbd>0</kbd></dt><dd><strong>适应窗口</strong><span>按宽高比完整显示</span></dd></div>
-        <div><dt><kbd>1</kbd></dt><dd><strong>原始大小</strong><span>切到 1:1 原始像素</span></dd></div>
-        <div><dt><kbd>+</kbd><kbd>−</kbd></dt><dd><strong>放大 / 缩小</strong><span>也可以双击图片</span></dd></div>
-        <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd><strong>上一张 / 下一张</strong><span>照片与 GIF 同组切换</span></dd></div>
-        <div><dt><kbd>Space</kbd></dt><dd><strong>播放 / 暂停 GIF</strong><span>动图也能停下来看</span></dd></div>
-        <div><dt><kbd>Esc</kbd></dt><dd><strong>关闭</strong><span>面板 → 阅读器，逐层退出</span></dd></div>
-      </dl>
     </section>
 
     <section class="install" id="install" aria-labelledby="install-title">
-      <div class="install-main">
-        <div class="install-copy" data-reveal>
-          <p class="eyebrow eyebrow-dark"><span class="status-dot" aria-hidden="true"></span>安装</p>
-          <h2 id="install-title">点开下一张图，<br>就停这里。</h2>
-          <p>免费，无需账户。安装后打开 x.com 或 twitter.com，点帖子里的图片就可以开始。</p>
-          <div class="install-actions">
-            <a class="button button-blue" href="https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf" target="_blank" rel="noopener noreferrer"><span>前往 Chrome 应用商店安装</span><span class="button-arrow" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
-            <a class="text-link text-link-light" href="demo/index.html?manual-open=1" target="_blank" rel="noopener noreferrer">再试一次在线演示 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
-          </div>
+      <div class="wrap install-inner">
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-mark" aria-hidden="true"></span>安装 / INSTALL</p>
+        <h2 id="install-title">把下一张图，<br><span class="accent">看清楚。</span></h2>
+        <p class="install-copy">在 Chrome 应用商店安装，Chrome 与 Edge 都能用。免费，无需账户。</p>
+        <div class="actions actions-center">
+          <a class="button button-primary" href="https://chromewebstore.google.com/detail/image-viewer-for-x/cmmnhjigapfagekdigkokaofjcjkbgjf" target="_blank" rel="noopener noreferrer">前往 Chrome 应用商店 <span class="button-icon" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
+          <a class="button button-ghost" href="demo/index.html?manual-open=1" target="_blank" rel="noopener noreferrer">先在线试用 <span class="button-icon" aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
         </div>
-        <ol class="install-steps" data-reveal>
-          <li><span class="step-no" aria-hidden="true">1</span><div><h3>安装扩展</h3><p>打开 Chrome 应用商店页面，点「添加至 Chrome」。Edge 也可通过该商店安装。</p></div></li>
-          <li><span class="step-no" aria-hidden="true">2</span><div><h3>固定到工具栏</h3><p>点浏览器右上角的拼图图标，把「X 图片查看器」固定出来。</p></div></li>
-          <li><span class="step-no" aria-hidden="true">3</span><div><h3>刷新 X，点开一张图</h3><p>在 x.com 或 twitter.com 的时间线、帖子详情页或文章里点任意一张照片或 GIF。</p></div></li>
-        </ol>
-      </div>
-      <div class="install-support">
-        <div class="support-line"><span class="support-label">浏览器</span><span class="support-list"><span class="is-supported">Chrome</span><span class="is-supported">Edge</span><span class="is-supported">Firefox 140+ <small>不含文字识别</small></span><span class="is-unsupported">Safari</span></span></div>
-        <details class="manual-install">
-          <summary>需要手动安装或使用 Firefox？<span aria-hidden="true">＋</span></summary>
-          <div class="manual-body">
-            <p>Chrome / Edge：解压下载的 ZIP，在 <code>chrome://extensions</code> 打开开发者模式，选择「加载已解压的扩展程序」。</p>
-            <p>Firefox 140+：下载 ZIP 后，在 <code>about:debugging#/runtime/this-firefox</code> 选择「临时载入附加组件」，选中解压目录里的 <code>manifest.json</code>。临时加载在浏览器重启后失效。</p>
-            <p class="manual-links"><a class="text-link" href="https://github.com/lattechen925/image-viewer-for-x/releases/latest" target="_blank" rel="noopener noreferrer">前往下载页 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a><span>最新版本 1.1.0</span></p>
-          </div>
-        </details>
+        <p class="install-foot">安装后，在 x.com 或 twitter.com 点开任意一张照片或 GIF 即可。<br>需要手动安装包？<a href="https://github.com/lattechen925/image-viewer-for-x/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a></p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-top">
-      <a class="brand brand-footer" href="#top" aria-label="X 图片查看器，回到顶部"><img src="assets/icon.png" width="32" height="32" alt=""><span>X 图片查看器</span></a>
+    <div class="wrap footer-inner">
+      <a class="brand brand-footer" href="#top" aria-label="X 图片查看器，回到顶部">
+        <img src="assets/icon.png" width="32" height="32" alt="">
+        <span>X 图片查看器</span>
+      </a>
       <nav class="footer-nav" aria-label="页脚导航">
-        <a href="#features">能做什么</a>
-        <a href="#try">在线试用</a>
-        <a href="#shortcuts">快捷键</a>
         <a href="privacy.html">隐私政策</a>
-        <a href="https://lattechen925.github.io/" target="_blank" rel="noopener noreferrer">其他小项目 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
         <a href="https://github.com/lattechen925/image-viewer-for-x" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
+        <a href="https://lattechen925.github.io/" target="_blank" rel="noopener noreferrer">其他小项目 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
       </nav>
     </div>
-    <div class="footer-legal">
-      <p>X 图片查看器是一个独立作品，与 X Corp. 没有关联，也未获其认可。X 的名称及相关标志是其各自权利人的商标。</p>
-      <p>© 2026 X 图片查看器 · 这页没有跟踪脚本。</p>
+    <div class="wrap footer-legal">
+      <p>© 2026 X 图片查看器</p>
+      <p>独立作品，与 X Corp. 没有关联，也未获其认可。X 是其各自权利人的商标。</p>
     </div>
   </footer>
-
-  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
-    <div class="lightbox-inner">
-      <button class="lightbox-close" type="button" aria-label="关闭截图">×</button>
-      <img id="lightbox-image" src="" alt="">
-      <p id="lightbox-caption"></p>
-    </div>
-  </dialog>
-
-  <script src="main.js" defer></script>
 </body>
 </html>
