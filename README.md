@@ -1,13 +1,13 @@
 # X 图片查看器 · 官网
 
-这是 [X 图片查看器](https://lattechen925.github.io/image-viewer-for-x/) 的宣传页与在线演示。站点由 GitHub Pages 从本仓库 `main` 分支根目录直接发布（`.nojekyll`）。
+这是 [X 图片查看器](https://lattechen925.github.io/image-viewer-for-x/) 的宣传页。站点由 GitHub Pages 从本仓库 `main` 分支根目录直接发布（`.nojekyll`）。
 
 ## 页面
 
 - `index.html` · `styles.css`：单页宣传站。无框架、无构建步骤、无 JavaScript、无统计脚本。
 - 顶部醒目写着「支持 Chrome / Edge」；下方是六项当前功能（缩放、图中文字、照片与 GIF、阅读记忆、高清/原图、工具条）。
 - `privacy.html` · `privacy.css`：中英双语隐私政策。
-- `demo/`：在线阅读器演示，使用扩展本体的阅读器组件与一张示例长图。
+- `demo/`：保留的在线阅读器演示，首页已不再提供入口。
 - `assets/shots/coast-gallery*.webp`：1.1.0 Chrome 应用商店宣传图中的阅读器画面；`assets/og-cover.png` 是 1200×630 分享图。
 - `assets/fonts/`：按页面用字裁剪过的 Noto Sans SC / IBM Plex Mono 子集（Noto Serif SC 留给隐私页；均为 SIL OFL 1.1，许可文本在同目录）。
 - `sitemap.xml` · `robots.txt` · `site.webmanifest` · `404.html`：站点附属文件。

@@ -81,8 +81,6 @@ ul { padding: 0; }
 .button:hover { transform: translateY(-1px); }
 .button-primary { border-color: var(--cyan); background: var(--cyan); color: #041a2d; }
 .button-primary:hover { border-color: #9de9ff; background: #9de9ff; }
-.button-ghost { border-color: rgba(185, 227, 255, 0.32); background: transparent; color: #eef9ff; }
-.button-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
 .button-icon { font-family: var(--mono); font-size: 15px; font-weight: 400; line-height: 1; }
 .hero-notes { display: flex; flex-wrap: wrap; gap: 7px 0; margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(193, 229, 255, 0.16); list-style: none; color: #8ba9be; font-family: var(--mono); font-size: 10.5px; line-height: 1.55; }
 .hero-notes li { display: inline-flex; align-items: center; white-space: nowrap; }
