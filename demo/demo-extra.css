@@ -1,0 +1,5 @@
+/* Page-level polish for the embedded demo. */
+.page { max-width: 908px; }
+.timeline { min-width: 0; }
+html { background: #fff; }
+@media (max-width: 760px) { .page { max-width: none; } }

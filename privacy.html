@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>隐私政策 — X 图片查看器</title>
+  <meta name="description" content="X 图片查看器的隐私政策：本机处理、无账户、无广告、无分析，也不使用开发者服务器。">
+  <link rel="canonical" href="https://lattechen925.github.io/x-image-reader/privacy.html">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/noto-serif-sc-900.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="privacy.css">
+</head>
+<body>
+  <a class="skip-link" href="#policy">跳到隐私政策正文</a>
+  <header class="policy-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="X 图片查看器首页"><img src="assets/icon.png" width="36" height="36" alt=""><span>X 图片查看器</span></a>
+      <nav class="policy-nav" aria-label="本页导航"><a href="index.html">首页</a><a href="#zh">简体中文</a><a href="#en" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main id="policy">
+    <div class="policy-intro">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>本地处理 / Local by design</p>
+      <h1>隐私政策</h1>
+      <p class="subtitle">Image Viewer for X — Privacy Policy</p>
+      <p class="effective">生效日期：<time datetime="2026-12-17">2026 年 12 月 17 日</time> · Effective date: 2026-12-17</p>
+      <p class="intro-copy">X 图片查看器在 x.com 和 twitter.com 上查看图片与 GIF。它没有开发者运营的服务器、账户系统、分析、广告或跟踪。</p>
+    </div>
+
+    <article class="policy" lang="zh-CN" id="zh" aria-labelledby="zh-title">
+      <h2 id="zh-title">简体中文</h2>
+      <p>X 图片查看器是适用于 Chrome、Edge 和 Firefox 的浏览器扩展，用于在 x.com 和 twitter.com 查看图片及 GIF 动图。本插件没有开发者运营的服务器、账户系统、统计分析、广告或跟踪功能。</p>
+      <h3>本机处理的数据</h3>
+      <p>在支持的 X 页面上，插件读取打开阅读器及切换同一帖子图片所需的图片或动图地址、图片尺寸和相关页面元素。插件在用户设备的浏览器本地扩展存储（<code>storage.local</code>）中保存开关、语言偏好、工具条位置、后台文字识别开关，以及读过的图片的媒体路径标识和上次阅读位置。插件不读取用户的一般浏览历史，也不会把这些设置或阅读位置发送给开发者。</p>
+      <h3>图片、复制与下载</h3>
+      <p>浏览器会从 X 的媒体域名请求图片和视频以供显示。阅读器先显示页面图片，再按屏幕尺寸请求相应版本；在需要时（例如“实际尺寸”、复制或下载）可能请求原图。只有用户点击“复制图片”时，插件才会从 <code>pbs.twimg.com</code> 请求所选图片，在内存中转换为 PNG 并写入本机剪贴板。只有用户点击“下载图片”时，浏览器才会把图片下载到本机。插件不会把图片上传给开发者或统计服务。向 X 请求媒体时适用 X 自身的隐私规则。</p>
+      <h3>文字识别（仅 Chrome / Edge）</h3>
+      <p>后台文字识别默认开启，打开图片后会自动运行；用户可在工具条设置或扩展弹窗中关闭。开启时，插件会从 <code>pbs.twimg.com</code> 请求当前图片，并在本机的 offscreen 扩展页面及其沙盒 iframe 内运行随扩展打包的 PaddleOCR.js 浏览器 SDK（PP-OCRv6 tiny 检测与识别模型）、ONNX Runtime Web 和 OpenCV.js。所有模型与代码均随扩展打包，不使用远程代码或外部 OCR 服务。图片与识别出的文字都不会发送给开发者或任何第三方。识别结果仅保存在当前页面会话的内存中，随页面关闭而清除。Firefox 构建不申请 offscreen 权限、不打包 OCR 资源，也不提供文字选择按钮。</p>
+      <h3>保存期限与控制</h3>
+      <p>偏好和阅读位置保存在浏览器的插件本地存储中，直到用户清除插件数据或卸载插件。用户将某张图片滚回顶部时，该图片的阅读位置会被删除。用户复制或下载后，剪贴板内容和下载文件由浏览器及操作系统管理。</p>
+      <h3>共享与有限用途</h3>
+      <p>开发者不会出售用户数据，也不会将其提供给广告商。通过浏览器扩展 API 获取的数据仅用于本插件所说明的图片查看功能，遵守 Chrome Web Store、Microsoft Edge Add-ons 及 Mozilla Add-ons 的相关政策。插件不执行远程代码。</p>
+      <p>隐私问题可通过扩展商店列表页面显示的开发者联系邮箱提出。</p>
+    </article>
+
+    <article class="policy policy-en" lang="en" id="en" aria-labelledby="en-title">
+      <h2 id="en-title">English</h2>
+      <p>Image Viewer for X is a browser extension for Chrome, Edge, and Firefox for viewing images and GIF-style videos on x.com and twitter.com. It has no developer-operated server, account system, analytics, advertising, or tracking.</p>
+      <h3>Data handled locally</h3>
+      <p>On supported X pages, the extension reads the image or GIF media URLs, image dimensions, and nearby page elements needed to open the reader and switch between images in a post. It stores the extension on/off setting, language preference, toolbar position, background text-recognition preference, and, for images the user reads, a media-path identifier with the last reading position in the browser's local extension storage (<code>storage.local</code>) on the user's device. It does not read the user's general browsing history. The extension does not send these settings or reading positions to the developer.</p>
+      <h3>Images, copying, and downloads</h3>
+      <p>The browser requests image and video files from X's media hosts to display them. The reader first shows the page image and then requests a screen-sized rendition; it may request the original image when needed (for example, for Actual Size mode, copying, or downloading). When the user clicks Copy Image, the extension requests the selected image from <code>pbs.twimg.com</code>, converts it to PNG in memory, and writes it to the local clipboard. When the user clicks Download Image, the browser downloads that image to the user's device. The extension does not upload copied or downloaded images to the developer or any analytics service. These requests to X are subject to X's own privacy practices.</p>
+      <h3>Text recognition (Chrome and Edge only)</h3>
+      <p>Background text recognition is on by default and runs after an image is opened; the user can turn it off in the toolbar settings or the extension popup. When enabled, the extension requests the current image from <code>pbs.twimg.com</code> and runs the bundled PaddleOCR.js browser SDK (PP-OCRv6 tiny detection and recognition models), ONNX Runtime Web and OpenCV.js locally inside an offscreen extension page and its sandboxed iframe. All models and code are packaged with the extension; no remote code or external OCR service is used. The image and recognized text are never sent to the developer or any other party. Recognition results stay in memory for the current page session and are cleared with the page. Firefox builds do not include the offscreen permission, OCR assets, or the text-selection button.</p>
+      <h3>Retention and control</h3>
+      <p>Preferences and reading positions remain in the browser's local extension storage until the user clears the extension's data or removes the extension. A reading position is removed when the user returns to the top of that image. Clipboard contents and downloaded files are controlled by the browser and operating system after the user chooses those actions.</p>
+      <h3>Sharing and limited use</h3>
+      <p>The developer does not sell user data or transfer it to advertisers. Data obtained through browser extension APIs is used only for the extension's stated image-viewing features, consistent with the Chrome Web Store, Microsoft Edge Add-ons, and Mozilla Add-ons policies. The extension does not use remote executable code.</p>
+      <p>For privacy questions, use the developer contact email shown on the extension's store listing.</p>
+    </article>
+  </main>
+
+  <footer class="policy-footer">
+    <div class="footer-inner">
+      <p>X 图片查看器是一个独立作品，与 X Corp. 没有关联，也未获其认可。</p>
+      <p><a href="index.html">返回首页</a><span aria-hidden="true">·</span><a href="#policy">回到顶部</a></p>
+    </div>
+  </footer>
+</body>
+</html>
